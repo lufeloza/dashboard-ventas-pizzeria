@@ -66,8 +66,5 @@ A continuación puedes ver cómo luce el dashboard con datos reales y su diseño
 ### Interfaz Principal
 ![Panel General](captura_dashboard.png)
 
-### Navegación y Filtros (Demo)
-![Animación del Dashboard](demo_dashboard.gif)
-
 ---
 **Elaborado como un proyecto de Portfolio de alto nivel técnico.**
